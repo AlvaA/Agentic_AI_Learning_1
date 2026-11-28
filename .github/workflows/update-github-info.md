@@ -20,8 +20,8 @@ env:
   GITHUB_BLOG_LATEST: https://github.blog/latest/
   GITHUB_BLOG_CHANGELOG: https://github.blog/changelog/
 tools:
-  edit:
-  web-fetch:
+  edit: true
+  web-fetch: true
 safe-outputs:
   create-pull-request:
     max: 1

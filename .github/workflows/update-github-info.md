@@ -14,10 +14,14 @@ network:
     - defaults
     - github
 engine:
-  id: copilot-sdk
+  id: copilot
+  copilot-sdk: true
 env:
   GITHUB_BLOG_LATEST: https://github.blog/latest/
   GITHUB_BLOG_CHANGELOG: https://github.blog/changelog/
+tools:
+  edit:
+  web-fetch:
 safe-outputs:
   create-pull-request:
     max: 1

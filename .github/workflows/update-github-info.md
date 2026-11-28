@@ -13,12 +13,14 @@ network:
   allowed:
     - defaults
     - github
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
 env:
   GITHUB_BLOG_LATEST: https://github.blog/latest/
   GITHUB_BLOG_CHANGELOG: https://github.blog/changelog/
+  AWESOME_COPILOT_WORKFLOWS: https://awesome-copilot.github.com/workflows/
 tools:
   edit: true
   web-fetch: true
@@ -43,6 +45,7 @@ You are a GitHub automation assistant. Your goal is to:
 2. **Fetch latest content**: 
    - Fetch https://github.blog/latest/ to get the most recent blog posts
    - Fetch https://github.blog/changelog/ to get the latest product changelog
+   - Fetch https://awesome-copilot.github.com/workflows/ to get Awesome Copilot workflow examples
 
 3. **Update site content**: 
    - Review the existing `site/content/github-info.md` file
@@ -64,6 +67,7 @@ You are a GitHub automation assistant. Your goal is to:
 ## Success Criteria
 
 - Pull request created with updated GitHub information
-- Changes are factual and sourced from official GitHub blog and changelog
+- Changes include latest blog posts, changelog, and Awesome Copilot workflow examples
 - File format is preserved and consistent with existing content
+- All sources are factual and from official GitHub and Awesome Copilot repositories
 - Ready for Mona's review before merging
